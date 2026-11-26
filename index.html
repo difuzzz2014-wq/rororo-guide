@@ -65,31 +65,28 @@ details.hl{border-color:var(--ac);box-shadow:0 0 0 3px rgba(108,76,245,.2)}
 <h2>Решения</h2>
 <details id="p-store"><summary>Не открывается Microsoft Store</summary>
 <ol><li>Перезагрузи компьютер и проверь интернет.</li><li>Обнови Windows: Параметры → Центр обновления Windows.</li><li>Нажми Win+R, введи <b>wsreset</b> и подожди, пока Store откроется сам.</li></ol>
-<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Попробовать снова: RoRoRo в Store</a><button class="btn s o go" data-t="p-help">Не помогло</button></div></details>
+<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Попробовать снова: RoRoRo в Store</a></div></details>
 <details id="p-stuck"><summary>Загрузка зависла на 0% или «В ожидании»</summary>
 <ol><li>В Store открой «Библиотека» → «Получить обновления».</li><li>Отмени загрузку и начни заново.</li><li>Отключи VPN, если он включён.</li></ol>
-<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Скачать заново</a><button class="btn s o go" data-t="p-help">Не помогло</button></div></details>
+<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Скачать заново</a></div></details>
 <details id="p-launch"><summary>Приложение не запускается</summary>
 <ol><li>Запусти RoRoRo от имени администратора (правая кнопка → «Запуск от имени администратора»).</li><li>Добавь RoRoRo в исключения антивируса или Защитника Windows.</li><li>Переустанови приложение: удали его и скачай заново.</li></ol>
-<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Переустановить RoRoRo</a><button class="btn s o go" data-t="p-help">Не помогло</button></div></details>
+<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Переустановить RoRoRo</a></div></details>
 <details id="p-login"><summary>Не могу войти в аккаунт</summary>
 <ol><li>Проверь логин, пароль и код двухэтапной защиты.</li><li>Выйди из аккаунта в браузере и попробуй войти в приложении снова.</li><li>Подожди 10–15 минут, если было много неудачных попыток.</li></ol>
-<div class="acts"><button class="btn s o go" data-t="p-help">Не помогло</button></div></details>
+</details>
 <details id="p-multi"><summary>Открывается только один аккаунт</summary>
 <ol><li>Закрой все окна игры и запусти аккаунты заново из RoRoRo.</li><li>Убедись, что у тебя последняя версия приложения — обнови её в Store.</li><li>Запускай аккаунты по одному, с паузой в несколько секунд.</li></ol>
-<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Проверить обновления RoRoRo</a><button class="btn s o go" data-t="p-help">Не помогло</button></div></details>
+<div class="acts"><a class="btn s store" href="#" target="_blank" rel="noopener">Проверить обновления RoRoRo</a></div></details>
 <details id="p-lag"><summary>Лаги и вылеты при нескольких аккаунтах</summary>
 <ol><li>Закрой лишние программы и вкладки браузера.</li><li>Поставь минимальную графику в настройках игры.</li><li>Уменьши число одновременных аккаунтов — каждый требует ОЗУ и процессор.</li></ol>
-<div class="acts"><button class="btn s o go" data-t="p-help">Не помогло</button></div></details>
+</details>
 
-<h2 id="p-help">Ничего не помогло?</h2>
-<div class="card"><p style="margin-top:0">Напиши мне — разберёмся вместе. Укажи, на каком шаге возникла проблема, и приложи скриншот.</p>
-<div class="acts"><a class="btn" href="https://funpay.com/users/21502627/" target="_blank" rel="noopener">💬 Написать на FunPay</a><a class="btn o store" href="#" target="_blank" rel="noopener">⬇ RoRoRo в Microsoft Store</a></div></div>
 <p class="note">Автор гайда: <a class="rr" href="https://funpay.com/users/21502627/" target="_blank" rel="noopener">профиль на FunPay</a></p>
 </div>
 <script>
 // Ссылка на RoRoRo в Microsoft Store. Замени на прямую ссылку приложения.
-var STORE_URL="https://apps.microsoft.com/search?query=RoRoRo";
+var STORE_URL="https://apps.microsoft.com/detail/9nmjcs390kwb?hl=ru-RU&gl=LV";
 document.querySelectorAll(".store").forEach(function(a){a.href=STORE_URL});
 document.querySelectorAll(".go").forEach(function(b){b.addEventListener("click",function(){
 var el=document.getElementById(b.dataset.t);if(!el)return;
